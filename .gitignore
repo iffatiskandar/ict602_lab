@@ -2,3 +2,4 @@ itt602_indiv/
 pawrescue/
 *.pdf
 .idea/
+**/google-services.json
